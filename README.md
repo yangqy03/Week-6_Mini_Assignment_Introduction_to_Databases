@@ -111,5 +111,5 @@ WHERE year = 2015 AND score < 45;
 - **SQL** – For all queries and CRUD operations  
 
 ## Deliverables 
-- `.university_ranking_analysissql` – All analysis queries   
+- `university_ranking_analysis.sql` – All analysis queries   
 - `README.md` – Documentation of steps, findings, and outputs 
